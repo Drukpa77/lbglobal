@@ -135,6 +135,14 @@ export function HomeNav() {
               }`}
               aria-hidden
             />
+            <a
+              href="https://booking.lbglobal.com.au"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={navLinkClass("https://booking.lbglobal.com.au", overHero)}
+            >
+              Booking
+            </a>
             <Link
               href="/newsletter"
               className={`rounded-full px-3.5 py-1.5 text-[0.8125rem] font-semibold transition-all duration-200 ${
@@ -245,6 +253,15 @@ export function HomeNav() {
                       </a>
                     );
                   })}
+                  <a
+                    href="https://booking.lbglobal.com.au"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-700 transition hover:bg-slate-100"
+                    onClick={() => setIsDrawerOpen(false)}
+                  >
+                    Booking
+                  </a>
                   <Link
                     href="/newsletter"
                     className="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-700 transition hover:bg-slate-100"
